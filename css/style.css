@@ -1,0 +1,20 @@
+@media (max-width:2560px) {
+
+    .a img{
+        height: 600px;
+        
+    }
+    .aa{
+        height: 100px;
+        width: 100px;
+        /* background: red; */
+        margin-top: -280px;
+        margin-left: 315px;
+        position: absolute;
+        border-radius: 50%;
+    }
+    .dd{
+        display: none;
+        margin-top: 100px;
+    }   
+}
